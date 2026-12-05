@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Invitación Yaros y Marce</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Parisienne&display=swap">
+<style>
+/* VOICE occasion: hushed, formal, printed
+   IDEA a stationery suite you page through like cards: one portrait slide per section, swiped vertically
+   PICTURE the monogram on the cover; fine line drawings (activities, formal wear); the floor plan; a large closing photo
+   COLOUR cream and coffee, slides alternating between the two; one fixed palette
+   TYPE Cormorant Garamond (small caps titles) + Parisienne (names)
+   LAYOUT portrait card filling the phone; on a computer the same card centred; bottom bar to move between slides */
+:root{color-scheme:light;--bg:#f6ecde;--card:#fbf4ea;--ink:#4a2c1d;--mute:#7d5c47;--soft:#b39478;--tint:#efe1cd;--line:#dcc6aa}
+.dark{--bg:#4a2c1d;--card:#5a3826;--ink:#f6ecde;--mute:#dcc6aa;--soft:#a8876b;--tint:#553322;--line:#6d4a36}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:#2e1c12;color:#4a2c1d;font:18px/1.5 "Cormorant Garamond",Georgia,serif;text-align:center;display:flex;flex-direction:column;overflow:hidden}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+.tt{font-size:clamp(26px,7.4vw,34px);font-variant:small-caps;letter-spacing:.05em}
+.orn{display:block;width:130px;height:26px;margin:6px auto 12px;color:var(--soft)}
+.k{color:var(--mute);margin:0 0 6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 24px;border:1px solid var(--ink);border-radius:999px;background:none;color:var(--ink);font:600 18px "Cormorant Garamond",serif;text-decoration:none;cursor:pointer}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.btn:hover{filter:brightness(1.1)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid var(--mute);outline-offset:3px}
+.sample{font-size:14px;color:var(--mute);font-style:italic}
+.ph{display:grid;place-items:center;padding:10px;border:1.5px dashed var(--soft);border-radius:4px;color:var(--mute);font-size:15px;background:repeating-linear-gradient(135deg,var(--tint) 0 12px,var(--bg) 12px 24px)}
+.extra{min-height:80px;width:100%;margin-top:18px}
+.line{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="orn" viewBox="0 0 200 40"><path d="M0 20H74M126 20H200" fill="none" stroke="currentColor" stroke-width="2.2"/><path transform="translate(80.154 0) scale(0.038462)" fill="currentColor" fill-rule="evenodd" d="M 258 16.967 C 197.296 20.979, 134.866 50.597, 91.868 95.784 C 50.414 139.347, 28.132 184.756, 18.404 245.500 C 15.639 262.767, 15.911 305.185, 18.895 322 C 33.164 402.418, 76.984 468.624, 142.914 509.376 C 149.032 513.158, 154.283 516.649, 154.583 517.135 C 155.967 519.373, 153.201 522.014, 142.760 528.424 C 109.445 548.876, 75.597 582.831, 57.114 614.341 C 30.132 660.341, 17.619 704.341, 17.539 753.500 C 17.426 822.572, 38.884 880.553, 84.222 933.684 C 129.443 986.678, 196.334 1019.941, 265.900 1024.027 C 282.507 1025.003, 310.744 1024.040, 322 1022.114 C 363.745 1014.971, 397.483 1002.031, 427.198 981.768 C 463.600 956.944, 490.020 928.617, 513.254 889.499 C 517.266 882.745, 519.141 883.456, 525.555 894.167 C 540.687 919.440, 563.268 945.877, 584.500 963.178 C 626.078 997.058, 668.917 1015.708, 722 1023.038 C 732.979 1024.554, 775.003 1024.570, 786 1023.062 C 857.556 1013.253, 917.565 978.718, 961.401 922.120 C 986.709 889.444, 1002.593 854.855, 1011.970 812 C 1018.425 782.504, 1018.829 737.392, 1012.903 708.044 C 997.587 632.202, 952.412 566.720, 888.730 528.053 C 873.864 519.027, 873.865 518.929, 889 509.421 C 950.633 470.699, 992.968 409.427, 1008.414 336.590 C 1018.028 291.250, 1013.723 237.841, 996.675 190.957 C 976.300 134.924, 933.771 83.925, 881.319 52.627 C 796.506 2.020, 684.284 4.624, 604 59.063 C 569.907 82.181, 541.807 111.686, 521.463 145.730 C 514.044 158.146, 515.272 158.671, 501.038 136.990 C 446.737 54.278, 357.823 10.368, 258 16.967 M 737 129.143 C 722.340 130.361, 714.508 131.897, 701.812 136.042 C 654.416 151.520, 619.567 186.471, 603.871 234.269 C 599.764 246.776, 599.234 250.619, 601.250 253.247 C 601.938 254.143, 608.800 257.163, 616.500 259.958 C 690.008 286.644, 751.610 345.829, 781.516 418.500 C 787.095 432.058, 787.153 432.081, 802.223 426.626 C 857.163 406.738, 897.198 353.612, 900.904 295.674 C 903.795 250.495, 890.521 211.333, 861.299 178.824 C 836.673 151.427, 801.687 133.481, 766.177 130.031 C 749.119 128.374, 747.018 128.310, 737 129.143 M 259.094 130.202 C 230.932 133.331, 194.693 150.954, 174.441 171.368 C 131.673 214.477, 117.584 273.825, 136.448 331.410 C 151.387 377.015, 188.850 414.031, 235 428.786 C 253.549 434.717, 253.827 434.617, 259.535 420 C 287.128 349.342, 348.268 288.391, 418 262.025 C 429.550 257.658, 430.370 256.824, 429.596 250.226 C 427.854 235.382, 414.877 206.552, 402.627 190.310 C 368.790 145.447, 317.016 123.765, 259.094 130.202 M 500.500 363.616 C 464.166 368.894, 431.872 384.811, 407.500 409.453 C 383.151 434.071, 369.410 459.282, 361.776 493.345 C 358.395 508.432, 358.413 544.646, 361.809 559.811 C 377.144 628.281, 427.861 677.335, 496 689.603 C 508.632 691.877, 536.105 691.941, 548.162 689.724 C 605.579 679.165, 652.688 640.866, 673.080 588.165 C 689.644 545.359, 687.272 494.459, 666.808 453.584 C 644.562 409.150, 604.886 378.076, 555.500 366.407 C 544.790 363.876, 510.638 362.143, 500.500 363.616 M 234.805 608.935 C 184.050 625.220, 144.600 669.972, 132.488 725 C 130.221 735.299, 129.370 764.464, 130.990 776.349 C 142.161 858.311, 215.471 917.610, 296.277 910.049 C 354.876 904.566, 401.741 869.178, 424.643 813.119 C 431.094 797.330, 431.147 797.457, 415.468 790.944 C 340.257 759.698, 283.678 699.651, 255.391 621.057 C 249.324 604.200, 249.408 604.249, 234.805 608.935 M 793.285 609.803 C 792.617 610.227, 790.261 615.821, 788.050 622.233 C 760.886 701.011, 702.264 762.292, 624.658 793.036 C 605.855 800.484, 605.401 800.969, 608.979 809.777 C 623.738 846.110, 649.933 876.395, 680.057 891.954 C 726.992 916.195, 775.917 917.152, 820.596 894.705 C 862.583 873.609, 889.471 838.923, 901.758 790 C 905.496 775.115, 905.782 739.689, 902.277 725.500 C 888.970 671.616, 854.066 630.379, 806.149 611.928 C 798.365 608.930, 795.423 608.444, 793.285 609.803"/></symbol></svg>
+
+<style>
+.demo{flex:none;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;padding:6px 10px;background:#efe1cd;font-size:15px;color:#7d5c47}
+.demo select{font:16px "Cormorant Garamond",serif;min-height:34px;padding:2px 6px;border-radius:6px;border:1px solid #dcc6aa;background:#fbf4ea;color:#4a2c1d}
+.demo label{display:inline-flex;align-items:center;gap:6px}
+.demo input{width:18px;height:18px;accent-color:#4a2c1d}
+.app{position:relative;flex:1;width:100%;max-width:460px;margin:0 auto;display:flex;flex-direction:column;min-height:0;background:#f6ecde;box-shadow:0 0 40px rgba(0,0,0,.35)}
+.deck{flex:1;min-height:0;display:flex;flex-direction:column;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scroll-behavior:smooth;overscroll-behavior-y:contain;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-height:0;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;padding:22px 20px}
+.slide>.in{margin:auto 0;width:100%}
+</style>
+<div class="demo" id="demoBar">
+  <span>Prototipo</span>
+  <label for="who">Ver como:
+  <select id="who">
+    <option value="">Sin link personal</option>
+    <option value="a7k2">Familia López Herrera</option>
+    <option value="m3q9">Diego Ramírez</option>
+    <option value="z8p1">Lucía Méndez</option>
+  </select></label>
+  <label for="simSeat"><input type="checkbox" id="simSeat"> Simular mesas</label>
+</div>
+
+<div class="app">
+<main class="deck" id="deck">
+
+<style>
+.cover .mimg{display:block;width:min(62%,240px);height:auto;margin:0 auto 22px}
+.pre{font-variant:small-caps;letter-spacing:.14em;font-size:19px;color:var(--mute);margin:0}
+.cover h1{font:clamp(48px,13vw,62px)/1.15 Parisienne,cursive;font-weight:400;margin:4px 0 12px}
+.cover .d{font-size:21px;font-weight:600;font-variant:small-caps;letter-spacing:.06em;margin:0}
+.cover .c{color:var(--mute);margin:4px 0 0}
+.swipe{margin-top:36px;font-size:15px;color:var(--mute);font-style:italic}
+</style>
+<section class="slide cover" data-name="Inicio">
+  <div class="in">
+    <img class="mimg" src="monograma.svg" alt="Monograma YM">
+    <p class="pre">Nos casamos</p>
+    <h1>Yaros &amp; Marce</h1>
+    <p class="d">Sábado 24 de abril de 2027</p>
+    <p class="c">Hacienda Nueva Country Club<br>San José Pinula</p>
+    <p class="swipe">Deslicen hacia arriba para continuar ↑</p>
+  </div>
+</section>
+
+<style>
+.welcome h2.w{font:clamp(42px,11vw,50px)/1.15 Parisienne,cursive;margin-bottom:8px}
+.welcome p{margin:0 0 8px;font-size:17px}
+.welcome .ph{height:15vh;margin:0 auto 10px}
+.dress{margin-top:10px;padding-top:12px;border-top:1px solid var(--line)}
+.dress h3{font-size:24px;font-variant:small-caps;letter-spacing:.05em;margin-bottom:4px}
+.formal-ph{height:24vh;margin:6px 0 4px}
+.cap{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:4px 0 8px;text-align:center}
+.cap p{margin:0;font-size:15px;line-height:1.35;color:var(--mute)}
+.cap b{display:block;font-size:18px;font-variant:small-caps;letter-spacing:.05em;color:var(--ink)}
+</style>
+<section class="slide welcome dark" data-name="Bienvenida">
+  <div class="in">
+    <h2 class="w">Bienvenidos</h2>
+    <p>Después de tantos momentos compartidos, decidimos dar el siguiente paso y queremos vivirlo rodeados de las personas que han sido parte de nuestra historia. Gracias por acompañarnos en este día tan especial.</p>
+    <p class="sample">Texto provisional.</p>
+    <div class="dress">
+      <h3>Código de vestimenta: formal</h3>
+      <div class="ph formal-ph">Ilustración del código de vestimenta</div>
+      <div class="cap"><p><b>Ellas</b>Vestido largo, midi elegante o jumpsuit de noche</p><p><b>Ellos</b>Traje oscuro, camisa blanca y corbata; esmoquin opcional</p></div>
+      <p class="k">Les sugerimos evitar el blanco, reservado para la novia.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.people{list-style:none;padding:0;margin:4px 0 12px;font-size:24px;font-weight:600;line-height:1.45}
+.seats{display:inline-flex;align-items:baseline;gap:10px;margin-bottom:6px}
+.seats b{font-size:40px;font-weight:600;line-height:1}
+.seats span{font-variant:small-caps;letter-spacing:.06em;color:var(--mute)}
+.adults{margin:4px 0 0;font-style:italic;color:var(--mute)}
+.nums{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:10px 0 14px}
+.nums button{min-width:52px;min-height:48px;border:1px solid var(--ink);border-radius:999px;background:none;color:var(--ink);font:600 20px "Cormorant Garamond",serif;cursor:pointer}
+.nums button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.rsvp{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.rsvp h3{font-size:24px;font-variant:small-caps;letter-spacing:.08em}
+.rsvp fieldset{border:0;padding:0;margin:8px 0 14px;text-align:left}
+.rsvp legend{font-weight:600;margin-bottom:6px}
+.chk{display:flex;align-items:center;gap:12px;min-height:44px;padding:6px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--ink);flex:none}
+.rsvp .btn{width:100%}
+.two{display:grid;gap:10px;margin-top:14px}
+.done h3{font:40px/1.2 Parisienne,cursive;font-variant:normal;letter-spacing:0;margin:10px 0 4px}
+.done p{margin:0}
+.who{list-style:none;padding:0;margin:6px 0 0;font-size:21px;font-weight:600;line-height:1.5}
+.err{color:#b3261e;margin:10px 0 0;font-size:16px}
+.rsvp legend{width:100%}
+.note{font-size:14px;font-style:italic;color:var(--mute);margin:12px 0 0}
+</style>
+<section class="slide guests" data-name="Invitados">
+  <div class="in">
+    <h2 class="tt">Invitados</h2><svg class="orn"><use href="#orn"/></svg>
+    <div class="seats" id="gSeats" hidden><b id="gPases">0</b><span id="gPasesTxt">pases reservados</span></div>
+    <p class="adults">Con mucho cariño, esta celebración será solo para adultos.</p>
+    <div class="rsvp">
+      <h3>RSVP</h3>
+      <p class="k">Por favor confirmen antes del 1 de marzo de 2027.</p>
+      <div id="rsvpBox"></div>
+      <p class="note" id="demoNote">En el prototipo la respuesta no se guarda en la hoja.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl{list-style:none;margin:0 auto 22px;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:50%;top:8px;bottom:8px;border-left:1.5px solid var(--ink)}
+.tl li{display:grid;grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr);align-items:center;padding:7px 0}
+.tl .tx{text-align:right}
+.tl li.r .tx{text-align:left;grid-column:3;grid-row:1}
+.tl li.r .ic{grid-column:1;grid-row:1;justify-self:end}
+.tl i{grid-column:2;justify-self:center;width:11px;height:11px;border-radius:50%;background:var(--ink)}
+.tl li.r i{grid-row:1}
+.tl .ic{width:52px;height:46px;padding:2px;font-size:12px}
+.tl b{display:block;font-size:22px;font-weight:600;font-variant:small-caps;letter-spacing:.04em;line-height:1.2}
+.tl span{color:var(--mute);font-size:17px;white-space:nowrap}
+.alt{margin:10px 0 0;font-size:14px;color:var(--mute)}
+.alt a{color:inherit}
+</style>
+<section class="slide day dark" data-name="Itinerario">
+  <div class="in">
+    <h2 class="tt">Itinerario</h2><svg class="orn"><use href="#orn"/></svg>
+    <ol class="tl">
+      <li><div class="tx"><b>Ceremonia</b><span>3:00 – 4:00 pm</span></div><i></i>
+        <div class="ph ic">Ícono</div></li>
+      <li class="r"><div class="tx"><b>Cóctel</b><span>4:00 – 5:00 pm</span></div><i></i>
+        <div class="ph ic">Ícono</div></li>
+      <li><div class="tx"><b>Cena</b><span>6:00 – 7:00 pm</span></div><i></i>
+        <div class="ph ic">Ícono</div></li>
+      <li class="r"><div class="tx"><b>Fiesta</b><span>7:00 – 11:00 pm</span></div><i></i>
+        <div class="ph ic">Ícono</div></li>
+      <li><div class="tx"><b>Despedida</b><span>11:00 pm</span></div><i></i>
+        <div class="ph ic">Ícono</div></li>
+    </ol>
+    <a class="btn fill" id="cal" href="boda.ics">Agregar al calendario</a>
+    <p class="alt">¿No se agregó? <a href="boda.ics">iPhone / Outlook</a> · <a id="calG" target="_blank" rel="noopener" href="#">Google Calendar</a></p>
+  </div>
+</section>
+
+<style>
+.place .vn{font-size:23px;font-weight:600;margin:0}
+.place p{margin:0}
+.go{display:grid;gap:12px;margin-top:24px}
+.go .btn{width:100%}
+.go svg{width:22px;height:22px;flex:none}
+</style>
+<section class="slide place" data-name="Ubicación">
+  <div class="in">
+    <h2 class="tt">Cómo llegar</h2><svg class="orn"><use href="#orn"/></svg>
+    <p class="vn">Hacienda Nueva Country Club</p>
+    <p id="addr">Km 25, Ruta Nacional 18<br>San José Pinula</p>
+    <p class="k" style="margin-top:6px">El club tiene parqueo.</p>
+    <div class="go">
+      <a class="btn fill" id="waze" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.218 0C9.915 0 6.835 1.49 4.723 4.148c-1.515 1.913-2.31 4.272-2.31 6.706v1.739c0 .894-.62 1.738-1.862 1.813-.298.025-.547.224-.547.522-.05.82.82 2.31 2.012 3.502.82.844 1.788 1.515 2.832 2.036a3 3 0 0 0 2.955 3.528 2.966 2.966 0 0 0 2.931-2.385h2.509c.323 1.689 2.086 2.856 3.974 2.21 1.64-.546 2.36-2.409 1.763-3.924a12.84 12.84 0 0 0 1.838-1.465 10.73 10.73 0 0 0 3.18-7.65c0-2.882-1.118-5.589-3.155-7.625A10.899 10.899 0 0 0 13.218 0zm0 1.217c2.558 0 4.967.994 6.78 2.807a9.525 9.525 0 0 1 2.807 6.78A9.526 9.526 0 0 1 20 17.585a9.647 9.647 0 0 1-6.78 2.807h-2.46a3.008 3.008 0 0 0-2.93-2.41 3.03 3.03 0 0 0-2.534 1.367v.024a8.945 8.945 0 0 1-2.41-1.788c-.844-.844-1.316-1.614-1.515-2.11a2.858 2.858 0 0 0 1.441-.846 2.959 2.959 0 0 0 .795-2.036v-1.789c0-2.11.696-4.197 2.012-5.861 1.863-2.385 4.62-3.726 7.6-3.726zm-2.41 5.986a1.192 1.192 0 0 0-1.191 1.192 1.192 1.192 0 0 0 1.192 1.193A1.192 1.192 0 0 0 12 8.395a1.192 1.192 0 0 0-1.192-1.192zm7.204 0a1.192 1.192 0 0 0-1.192 1.192 1.192 1.192 0 0 0 1.192 1.193 1.192 1.192 0 0 0 1.192-1.193 1.192 1.192 0 0 0-1.192-1.192zm-7.377 4.769a.596.596 0 0 0-.546.845 4.813 4.813 0 0 0 4.346 2.757 4.77 4.77 0 0 0 4.347-2.757.596.596 0 0 0-.547-.845h-.025a.561.561 0 0 0-.521.348 3.59 3.59 0 0 1-3.254 2.061 3.591 3.591 0 0 1-3.254-2.061.64.64 0 0 0-.546-.348z"/></svg>Abrir en Waze</a>
+      <a class="btn" id="gmaps" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.527 4.799c1.212 2.608.937 5.678-.405 8.173-1.101 2.047-2.744 3.74-4.098 5.614-.619.858-1.244 1.75-1.669 2.727-.141.325-.263.658-.383.992-.121.333-.224.673-.34 1.008-.109.314-.236.684-.627.687h-.007c-.466-.001-.579-.53-.695-.887-.284-.874-.581-1.713-1.019-2.525-.51-.944-1.145-1.817-1.79-2.671L19.527 4.799zM8.545 7.705l-3.959 4.707c.724 1.54 1.821 2.863 2.871 4.18.247.31.494.622.737.936l4.984-5.925-.029.01c-1.741.601-3.691-.291-4.392-1.987a3.377 3.377 0 0 1-.209-.716c-.063-.437-.077-.761-.004-1.198l.001-.007zM5.492 3.149l-.003.004c-1.947 2.466-2.281 5.88-1.117 8.77l4.785-5.689-.058-.05-3.607-3.035zM14.661.436l-3.838 4.563a.295.295 0 0 1 .027-.01c1.6-.551 3.403.15 4.22 1.626.176.319.323.683.377 1.045.068.446.085.773.012 1.22l-.003.016 3.836-4.561A8.382 8.382 0 0 0 14.67.439l-.009-.003zM9.466 5.868L14.162.285l-.047-.012A8.31 8.31 0 0 0 11.986 0a8.439 8.439 0 0 0-6.169 2.766l-.016.018 3.665 3.084z"/></svg>Abrir en Google Maps</a>
+    </div>
+    <div class="ph extra">Espacio libre: foto, frase o ilustración</div>
+  </div>
+</section>
+
+<style>
+.tables .tt{font-size:clamp(22px,6.2vw,28px)}
+.mesa{font-size:24px;font-weight:600;margin:0 0 16px}
+.mapw{position:relative}
+.mapw svg{display:block;width:100%;height:auto}
+.map text{font-family:"Cormorant Garamond",serif;font-weight:700;fill:var(--ink);font-variant-numeric:lining-nums}
+.map .me circle,.map .me rect{fill:var(--ink)}
+.map .me text{fill:var(--bg)}
+.ring{fill:none;stroke:var(--ink);stroke-width:3;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.15}}
+.mapw.off svg{opacity:.4}
+.lock{position:absolute;inset:0;display:grid;place-items:center;padding:16px}
+.lock span{background:var(--bg);border:1px solid var(--ink);border-radius:999px;padding:8px 20px;font-weight:600}
+</style>
+<section class="slide tables dark" data-name="Mesas">
+  <div class="in">
+    <h2 class="tt">Aquí comienza la celebración, encuentra tu lugar</h2><svg class="orn"><use href="#orn"/></svg>
+    <p class="mesa" id="tMsg"></p>
+    <div class="mapw" id="mapw">
+      <svg class="map" id="map" viewBox="0 0 960 520" aria-label="Plano de mesas"></svg>
+      <div class="lock" id="lock"><span>Disponible próximamente</span></div>
+    </div>
+    <div class="ph extra">Espacio libre: foto, frase o ilustración</div>
+  </div>
+</section>
+
+<style>
+.gifts p{margin:0 0 10px}
+.gift-ic{height:110px;margin:0 0 14px}
+.banks{display:grid;gap:10px;margin-top:16px}
+</style>
+<section class="slide gifts" data-name="Regalos">
+  <div class="in">
+    <h2 class="tt">Regalos</h2><svg class="orn"><use href="#orn"/></svg>
+    <div class="ph gift-ic">Ilustración</div>
+    <p>Su presencia es nuestro mejor regalo. Si desean tener un detalle con nosotros, pueden hacerlo por transferencia.</p>
+    <div class="banks" id="banks"></div>
+    <p class="sample" style="margin-top:8px">Texto y links provisionales.</p>
+    <div class="ph extra">Espacio libre: foto, frase o ilustración</div>
+  </div>
+</section>
+
+<style>
+.closing{padding:0}
+.closing .photo{flex:1;min-height:0;border:0;border-bottom:1.5px dashed var(--soft);border-radius:0;font-size:17px}
+.closing .foot{flex:none;padding:18px 20px 22px}
+.closing h2{font:clamp(40px,11vw,50px)/1.15 Parisienne,cursive}
+.closing p{margin:4px 0 0;color:var(--mute);font-size:16px}
+</style>
+<section class="slide closing dark" data-name="Gracias">
+  <div class="ph photo">Foto grande de cierre</div>
+  <div class="foot">
+    <h2>¡Los esperamos!</h2>
+    <p>¿Dudas? Escríbannos al +502 5555 0123 <span class="sample">(ejemplo)</span></p>
+  </div>
+</section>
+
+</main>
+
+<style>
+.bar{flex:none;display:grid;grid-template-columns:48px minmax(0,1fr) 48px 48px;align-items:center;gap:4px;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));background:#f6ecde;border-top:1px solid #dcc6aa;color:#4a2c1d}
+.bar button{width:44px;height:44px;border:0;border-radius:50%;background:none;color:inherit;display:grid;place-items:center;cursor:pointer}
+.bar button:disabled{opacity:.25;cursor:default}
+.bar svg{width:22px;height:22px}
+.where b{display:block;font-size:18px;font-weight:600;font-variant:small-caps;letter-spacing:.05em;line-height:1.1}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:5px}
+.dots i{width:6px;height:6px;border-radius:50%;background:#dcc6aa}
+.dots i.on{background:#4a2c1d}
+.menu{position:absolute;left:0;right:0;bottom:0;z-index:5;background:#f6ecde;color:#4a2c1d;border-top:1px solid #dcc6aa;box-shadow:0 -12px 30px rgba(0,0,0,.25);padding:14px 14px calc(70px + env(safe-area-inset-bottom,0px));transform:translateY(100%);visibility:hidden;transition:transform .25s ease,visibility .25s}
+.menu.open{transform:none;visibility:visible}
+.menu ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.menu button{width:100%;min-height:46px;border:1px solid #dcc6aa;border-radius:8px;background:#fbf4ea;color:inherit;font:600 18px "Cormorant Garamond",serif;cursor:pointer}
+.menu button.on{background:#4a2c1d;color:#f6ecde;border-color:#4a2c1d}
+</style>
+<nav class="menu" id="menu" aria-label="Secciones"><ol id="menuList"></ol></nav>
+<div class="bar">
+  <button type="button" id="prev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 15l7-7 7 7"/></svg></button>
+  <div class="where"><b id="curName">Inicio</b><div class="dots" id="dots"></div></div>
+  <button type="button" id="next" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 9l7 7 7-7"/></svg></button>
+  <button type="button" id="menuBtn" aria-label="Menú de secciones" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</div>
+
+<script>
+{
+/* ===== Configuración: esto es lo que ustedes editan ===== */
+const CONFIG = {
+  /* Link de la aplicación web de Google Apps Script. Vacío = prototipo con invitados de ejemplo. */
+  api: "https://script.google.com/macros/s/AKfycbyI0f4JXi36rMG2pw5ImiRhtJTnzHrC_P5yHuuGEhZh3qVQM0W8jnKuLQwJUj-9NIpRPw/exec",
+  place: "Hacienda Nueva Country Club, San José Pinula",
+  calDates: "20270424T210000Z/20270425T050000Z",
+  title: "Boda Yaros & Marce",
+  banks: [
+    {label: "Transferencia Banco A", url: "#"},
+    {label: "Transferencia Banco B", url: "#"}
+  ]
+};
+/* Invitados de ejemplo, solo para el prototipo (cuando api está vacío). */
+const GUESTS = {
+  a7k2: {name: "Familia López Herrera", people: ["Juan López", "Ana Herrera", "Sofía López"], mesa: 4},
+  m3q9: {name: "Diego Ramírez", people: ["Diego Ramírez", "Acompañante"], mesa: 17},
+  z8p1: {name: "Lucía Méndez", people: ["Lucía Méndez"], mesa: 12}
+};
+
+/* Plano: columnas fijas. Bajando por cada lado se alternan la columna del medio y la fila de afuera/adentro:
+   13 → 5/19 → 11 → 3/17 → 9 → 1/15 → 7 (en espejo 14 → 6/20 → 12 → 4/18 → 10 → 2/16 → 8).
+   - Junto a una mesa rectangular, los bordes se tocan.
+   - Entre dos redondas, la de abajo empieza a 3/4 de la altura de la de arriba (se traslapan 1/4 del diámetro). */
+const R = 40, RH = 42, OVERLAP = R / 2;
+const X = {L1: 75, L2: 205, L3: 335, R3: 625, R2: 755, R1: 885};
+const Y = {}; {
+  const seq = [["m1", "o"], ["r1", "o"], ["m2", "r"], ["r2", "o"], ["m3", "o"], ["r3", "o"], ["m4", "r"]];
+  const half = t => t === "o" ? R : RH / 2;
+  let y = 80, prev = null;
+  for (const [k, t] of seq) {
+    if (prev) y += half(prev) + half(t) - (prev === "o" && t === "o" ? OVERLAP : 0);
+    Y[k] = y; prev = t;
+  }
+}
+const TABLES = [
+  [14, X.L2, Y.m1], [20, X.L1, Y.r1], [6, X.L3, Y.r1], [12, X.L2, Y.m2, "r"],
+  [18, X.L1, Y.r2], [4, X.L3, Y.r2], [10, X.L2, Y.m3],
+  [16, X.L1, Y.r3], [2, X.L3, Y.r3], [8, X.L2, Y.m4, "r"],
+  [13, X.R2, Y.m1], [5, X.R3, Y.r1], [19, X.R1, Y.r1], [11, X.R2, Y.m2, "r"],
+  [3, X.R3, Y.r2], [17, X.R1, Y.r2], [9, X.R2, Y.m3],
+  [1, X.R3, Y.r3], [15, X.R1, Y.r3], [7, X.R2, Y.m4, "r"]
+];
+
+const $ = id => document.getElementById(id);
+const esc = v => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let simulate = false;
+
+/* Plano de mesas: escenario, pista, entrada, mesas y número */
+function drawMap(sel){
+  const S = 'stroke="var(--ink)" stroke-width="2.5" fill="var(--card)"';
+  let h = `<rect x="12" y="12" width="936" height="484" rx="28" fill="none" stroke="var(--ink)" stroke-width="2.5"/>`;
+  h += `<rect x="380" y="34" width="200" height="46" rx="4" ${S}/><text x="480" y="67" text-anchor="middle" font-size="34">Escenario</text>`;
+  /* pista entre las dos columnas interiores */
+  const px = 420, pw = 120, py = 104, ph = 120;
+  h += `<rect x="${px}" y="${py}" width="${pw}" height="${ph}" ${S}/>`;
+  h += `<text x="480" y="${py + ph / 2}" text-anchor="middle" dominant-baseline="central" font-size="34">Pista</text>`;
+  h += `<rect x="390" y="478" width="180" height="40" fill="var(--bg)"/><text x="480" y="505" text-anchor="middle" font-size="34">Entrada</text>`;
+  for (const [n, x, y, kind] of TABLES) {
+    const me = sel.has(n);
+    let g = `<g class="${me ? "me" : ""}">`;
+    if (kind) {
+      if (me) g += `<rect class="ring" x="${x - 72}" y="${y - RH / 2 - 10}" width="144" height="${RH + 20}" rx="10"/>`;
+      g += `<rect x="${x - 60}" y="${y - RH / 2}" width="120" height="${RH}" rx="4" ${S}/>`;
+    } else {
+      if (me) g += `<circle class="ring" cx="${x}" cy="${y}" r="${R + 12}"/>`;
+      g += `<circle cx="${x}" cy="${y}" r="${R}" ${S}/>`;
+    }
+    h += g + `<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central" font-size="44">${n}</text></g>`;
+  }
+  $("map").innerHTML = h;
+}
+
+/* Invitado según el link (#id o ?id=) */
+function currentId(){
+  const q = new URLSearchParams(location.search).get("id");
+  return (q || location.hash.slice(1)).trim().toLowerCase();
+}
+
+/* Datos: de la hoja de Google (CONFIG.api) o, en el prototipo, de los ejemplos */
+const DEMO = !CONFIG.api;
+const demoResp = {};
+async function loadGuest(id){
+  if (!id) return null;
+  if (DEMO) {
+    const g = GUESTS[id]; if (!g) return null;
+    const r = demoResp[id] || {respuesta: "", asisten: []};
+    const who = r.respuesta ? r.asisten : g.people;
+    return {nombre: g.name, personas: g.people, respuesta: r.respuesta, asisten: r.asisten,
+      mesas: simulate ? who.map(p => ({persona: p, mesa: g.mesa})) : undefined};
+  }
+  const res = await fetch(`${CONFIG.api}?id=${encodeURIComponent(id)}`);
+  const d = await res.json();
+  return d.ok ? d : null;
+}
+async function sendRsvp(id, asisten){
+  if (DEMO) { demoResp[id] = {respuesta: asisten.length ? "Asistirán" : "No asistirán", asisten}; return {ok: true}; }
+  const res = await fetch(`${CONFIG.api}?action=rsvp&id=${encodeURIComponent(id)}&asisten=${encodeURIComponent(JSON.stringify(asisten))}`);
+  return res.json();
+}
+
+let guest = null, gid = "";
+function showForm(){
+  const g = guest, n = g.personas.length;
+  $("rsvpBox").innerHTML = `<form id="f"><fieldset><legend>${n === 1 ? "Esta invitación es para:" : "Marquen quiénes asistirán:"}</legend>${g.personas.map((p, i) =>
+    `<label class="chk"><input type="checkbox" id="p${i}" ${!g.respuesta || g.asisten.includes(p) ? "checked" : ""}> ${esc(p)}</label>`).join("")}</fieldset>
+    <div class="two"><button class="btn fill" type="submit" id="send">Confirmar asistencia</button><button class="btn" type="button" id="no">${n === 1 ? "No podré asistir" : "No podremos asistir"}</button></div>
+    <p class="err" id="err" hidden></p></form>`;
+  $("f").addEventListener("submit", e => { e.preventDefault(); submit(g.personas.filter((_, i) => $("p" + i).checked)); });
+  $("no").addEventListener("click", () => submit([]));
+}
+async function submit(list){
+  const btns = [...$("rsvpBox").querySelectorAll("button")];
+  btns.forEach(b => b.disabled = true);
+  $("err").hidden = true;
+  $("send").textContent = "Enviando…";
+  try {
+    const r = await sendRsvp(gid, list);
+    if (!r.ok) throw new Error(r.error || "error");
+    guest.respuesta = list.length ? "Asistirán" : "No asistirán";
+    guest.asisten = list;
+    showDone();
+    if (DEMO) render();
+  } catch (e) {
+    btns.forEach(b => b.disabled = false);
+    $("send").textContent = "Confirmar asistencia";
+    $("err").textContent = "No pudimos guardar su respuesta. Revisen su conexión e intenten de nuevo.";
+    $("err").hidden = false;
+  }
+}
+function showDone(){
+  const yes = guest.asisten;
+  $("rsvpBox").innerHTML = (yes.length
+    ? `<div class="done"><h3>¡Gracias!</h3><p>Tenemos confirmada la asistencia de:</p><ul class="who">${yes.map(p => `<li>${esc(p)}</li>`).join("")}</ul></div>`
+    : `<div class="done"><h3>Los vamos a extrañar</h3><p>Registramos que no podrán asistir.</p></div>`)
+    + `<button class="btn" type="button" id="change" style="margin-top:14px">Cambiar respuesta</button>`;
+  $("change").addEventListener("click", showForm);
+}
+
+function seating(g){
+  const on = g && Array.isArray(g.mesas);
+  const mesas = on ? g.mesas.filter(m => m.mesa) : [];
+  $("mapw").classList.toggle("off", !on);
+  $("lock").hidden = on;
+  drawMap(new Set(mesas.map(m => m.mesa)));
+  if (!on) { $("tMsg").textContent = g || !gid ? "El plano estará disponible aquí en marzo de 2027." : ""; return; }
+  if (!mesas.length) { $("tMsg").textContent = "Muy pronto verán aquí su mesa."; return; }
+  const by = {};
+  mesas.forEach(m => (by[m.mesa] = by[m.mesa] || []).push(m.persona));
+  const keys = Object.keys(by);
+  $("tMsg").textContent = keys.length === 1 ? `Su mesa: ${keys[0]}`
+    : keys.map(k => `${by[k].join(" y ")}: mesa ${k}`).join(" · ");
+}
+
+async function render(){
+  gid = currentId();
+  $("demoBar").hidden = !DEMO;
+  $("demoNote").hidden = !DEMO;
+  if (DEMO) $("who").value = GUESTS[gid] ? gid : "";
+  $("gSeats").hidden = true;
+  $("rsvpBox").innerHTML = gid ? '<p class="k">Cargando su invitación…</p>' : "";
+  try { guest = await loadGuest(gid); } catch (e) { guest = null; }
+  const g = guest;
+  if (g) {
+    $("gPases").textContent = g.personas.length;
+    $("gPasesTxt").textContent = g.personas.length === 1 ? "pase reservado" : "pases reservados";
+    $("gSeats").hidden = false;
+    g.respuesta ? showDone() : showForm();
+  } else {
+    $("rsvpBox").innerHTML = gid
+      ? '<p class="k">No encontramos esta invitación. Revisen que el link esté completo.</p>'
+      : '<p class="k">Abran el link personal que les enviamos por WhatsApp para ver sus pases y confirmar.</p>';
+  }
+  seating(g);
+}
+
+/* Slides verticales y navegación */
+const deck = $("deck"), slides = [...deck.querySelectorAll(".slide")];
+let cur = -1;
+$("dots").innerHTML = slides.map(() => "<i></i>").join("");
+$("menuList").innerHTML = slides.map((s, i) => `<li><button type="button" data-i="${i}">${esc(s.dataset.name)}</button></li>`).join("");
+function go(i){
+  i = Math.max(0, Math.min(slides.length - 1, i));
+  deck.scrollTo({top: i * deck.clientHeight});
+  closeMenu();
+}
+function mark(){
+  const i = Math.max(0, Math.min(slides.length - 1, Math.round(deck.scrollTop / deck.clientHeight)));
+  if (i === cur) return;
+  cur = i;
+  $("curName").textContent = slides[i].dataset.name;
+  [...$("dots").children].forEach((d, k) => d.classList.toggle("on", k === i));
+  [...$("menuList").querySelectorAll("button")].forEach((b, k) => b.classList.toggle("on", k === i));
+  $("prev").disabled = i === 0;
+  $("next").disabled = i === slides.length - 1;
+}
+function closeMenu(){ $("menu").classList.remove("open"); $("menuBtn").setAttribute("aria-expanded", "false"); }
+deck.addEventListener("scroll", () => requestAnimationFrame(mark), {passive: true});
+$("prev").addEventListener("click", () => go(cur - 1));
+$("next").addEventListener("click", () => go(cur + 1));
+$("menuBtn").addEventListener("click", () => {
+  const open = !$("menu").classList.contains("open");
+  $("menu").classList.toggle("open", open);
+  $("menuBtn").setAttribute("aria-expanded", String(open));
+});
+$("menuList").addEventListener("click", e => { const b = e.target.closest("button"); if (b) go(+b.dataset.i); });
+document.addEventListener("keydown", e => {
+  if (e.target.closest("input,select,textarea")) return;
+  if (e.key === "ArrowDown" || e.key === "PageDown" || e.key === "ArrowRight") { e.preventDefault(); go(cur + 1); }
+  if (e.key === "ArrowUp" || e.key === "PageUp" || e.key === "ArrowLeft") { e.preventDefault(); go(cur - 1); }
+  if (e.key === "Escape") closeMenu();
+});
+const ro = new ResizeObserver(() => { deck.style.scrollBehavior = "auto"; deck.scrollTop = Math.max(0, cur) * deck.clientHeight; deck.style.scrollBehavior = ""; });
+ro.observe(deck);
+
+/* Links */
+const q = encodeURIComponent(CONFIG.place);
+$("waze").href = `https://waze.com/ul?q=${q}&navigate=yes`;
+$("gmaps").href = `https://www.google.com/maps/search/?api=1&query=${q}`;
+$("banks").innerHTML = CONFIG.banks.map(b => `<a class="btn" target="_blank" rel="noopener" href="${esc(b.url)}">${esc(b.label)}</a>`).join("");
+const gcal = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(CONFIG.title) + "&dates=" + CONFIG.calDates + "&location=" + q;
+$("calG").href = gcal;
+/* Un solo botón: iPhone, iPad y Mac abren el archivo .ics (Calendario de Apple); Android y el resto, Google Calendar */
+if (!/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)) { $("cal").href = gcal; $("cal").target = "_blank"; $("cal").rel = "noopener"; }
+
+$("who").addEventListener("change", e => { location.hash = e.target.value; render(); });
+$("simSeat").addEventListener("change", e => { simulate = e.target.checked; render(); });
+window.addEventListener("hashchange", render);
+
+render();
+mark();
+}
+</script>
+</body>
+</html>
